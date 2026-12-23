@@ -27,7 +27,7 @@
 
 학습과 기록으로 자라는 중인 개발자입니다.
 **LLM 기반 AI Agent**가 주된 관심사고, **React (Frontend)** 와 **FastAPI (Backend)** 로 풀스택을 다지고 있어요.
-배운 건 [`Hard_Working`](https://chakki-the-potato.github.io/Hard_Working/) 블로그에 글로 남기고, 도구·아이디어는 직접 만들어 보면서 깊이를 더해가고 있습니다.
+배운 건 [`Hard_Working`](https://chanhee.dev/) 블로그에 글로 남기고, 도구·아이디어는 직접 만들어 보면서 깊이를 더해가고 있습니다.
 
 <!-- TODO: 위 문단은 자유롭게 다듬으세요 -->
 
@@ -102,13 +102,13 @@
 
 ---
 
-## 📝 Latest Posts ([전체 글 보기](https://chakki-the-potato.github.io/Hard_Working/))
+## 📝 Latest Posts ([전체 글 보기](https://chanhee.dev/))
 
 <!-- TODO: 새 글 올라오면 직접 갱신하세요 -->
 
-- 🌱 [**ccusage로 Claude 사용량 한눈에 파악하기**](https://chakki-the-potato.github.io/Hard_Working/posts/programming/ccusage-claude-usage/) — *2026.04.28*
-- 🌿 [**Astro + GitHub Pages + 텔레그램 봇 — 이 블로그를 만든 구조**](https://chakki-the-potato.github.io/Hard_Working/posts/works/hard-working-stack-buildlog/) — *2026.04.28*
-- 🌳 [**Hard_Working — 학습·포트폴리오·생각을 한 공간에 쌓기로 했다**](https://chakki-the-potato.github.io/Hard_Working/posts/works/starting-hard-working-blog/) — *2026.04.28*
+- 🌱 [**ccusage로 Claude 사용량 한눈에 파악하기**](https://chanhee.dev/posts/programming/ccusage-claude-usage/) — *2026.04.28*
+- 🌿 [**Astro + GitHub Pages + 텔레그램 봇 — 이 블로그를 만든 구조**](https://chanhee.dev/posts/works/hard-working-stack-buildlog/) — *2026.04.28*
+- 🌳 [**Hard_Working — 학습·포트폴리오·생각을 한 공간에 쌓기로 했다**](https://chanhee.dev/posts/works/starting-hard-working-blog/) — *2026.04.28*
 
 ---
 
@@ -126,7 +126,7 @@
   <a href="mailto:chanhee2468@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
   </a>
-  <a href="https://chakki-the-potato.github.io/Hard_Working/">
+  <a href="https://chanhee.dev/">
     <img src="https://img.shields.io/badge/Blog-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" alt="blog" />
   </a>
   <a href="https://github.com/chakki-the-potato">
